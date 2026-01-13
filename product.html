@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+      <link rel="icon" type="x-icon" href="https://thumbs.dreamstime.com/b/nike-logo-bawi-si%C3%A4%E2%84%A2-reklam%C3%A4%E2%84%A2-inc-jest-ameryka%C3%A5%E2%80%9Eska-firma-mi%C3%A4%E2%84%A2dzynarodowa-kt%C3%A3%C2%B3ra-anga%C3%A5%C2%BCuje-w-projekcie-rozwoju-produkcji-na-ca%C3%A5%E2%80%9Aym-139136474.jpg">
+    <title>Nike Store Products</title>
+    
+    
+</head>
+<body>
+<!-- navbar start -->
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">Nike Store</div>
+
+  <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="main.html">Home</a></li>
+    <li><a href="product.html">Products</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="cart">
+    <span id="cart-count" class="p1">0</span>
+  </div>
+</nav>
+
+
+<!-- CART PANEL -->
+<div id="cart-panel">
+  <div class="cart-header">
+    <h4>Your Cart</h4>
+    <span id="close-cart">✖</span>
+  </div>
+
+  <div id="cart-items"></div>
+
+  <div class="cart-footer">
+    <h5>Total Items: <span id="total-items">0</span></h5>
+    <h5>Total Price: $<span id="total-price">0</span></h5>
+  </div>
+</div>
+
+
+    <!-- navbar end -->
+
+
+<!-- Items Start -->
+<br>
+<div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card">
+      <img style="height: 500px;" src="https://cdn.dribbble.com/userupload/8117304/file/original-33f693eaf7ddf1809c47d205b68a1f56.png?resize=2048x2896&vertical=center" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Nike Orange Dunk</h5>
+        <h5  id="price" >$130</h5>
+        <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img style="height: 500px;" src="https://media.licdn.com/dms/image/v2/D4D22AQE-BJXbXmSM8A/feedshare-shrink_800/feedshare-shrink_800/0/1728405825894?e=2147483647&v=beta&t=1frnd-ObVo8iw7SkrV4Mnb5FQhDmV0SSL_SjCaDml5I" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Nike Sneakers</h5>
+        <h5  id="price" >$120</h5>
+        <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img style="height: 500px;" src="https://i.pinimg.com/originals/c1/93/b6/c193b603f82348383a8a134752a03810.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Nike Orange Jordans</h5>
+        <h5  id="price" >$155</h5>
+        <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img style="height: 500px;" src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/red-maximalist-nike-shoes-poster-instagram-p-design-template-9bb68dee0b7e505613688e970c31c997_screen.jpg?ts=1727391634" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Nike Red Jordans</h5>
+        <h5  id="price" >$200</h5>
+        <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+      </div>
+    </div>
+  </div>
+    <div class="col">
+        <div class="card">
+        <img style="height: 500px;" src="https://cdna.artstation.com/p/assets/images/images/072/088/118/large/tejasborse-new-snekar-design-copy.jpg?1706609291" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">Nike Blue Sneakers</h5>
+            <h5  id="price" >$150</h5>
+            <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+</div>
+
+        </div>
+    </div>
+    <div class="col">
+        <div class="card">
+        <img style="height: 500px;" src="https://images.footlocker.com/content/dam/final/footlocker/site/homepage/2024/november/241129-fl-recylbpyl-black-friday-hp/241129-fl-recylBpYl-black-friday-hp-1up-m.gif" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">Nike Black Sneakers</h5>
+            <h5  id="price" >$140</h5>
+            <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+</div>
+
+        </div>
+    </div>
+    <div class="col">
+        <div class="card">
+        <img style="height: 500px;" src="https://i.pinimg.com/736x/bb/b6/08/bbb608036e6aeb8276c8f50c7cd3d564.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">Nike Black Jordans</h5>
+            <h5  id="price" >$170</h5>
+            <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+</div>
+
+        </div>
+    </div>
+    <div class="col">
+        <div class="card">
+        <img style="height: 500px;" src="https://cdnb.artstation.com/p/assets/images/images/082/743/303/large/nikhil-saini-nike-shoes.jpg?1733823797" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">Nike White Sneakers</h5>
+            <h5  id="price" >$140</h5>
+            <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+</div>
+
+        </div>
+    </div>
+    <div class="col">
+        <div class="card">
+        <img style="height: 500px;" src="https://scontent-waw2-2.xx.fbcdn.net/v/t39.30808-6/517134879_122127572072866779_5406854774411396856_n.jpg?stp=dst-jpg_s565x565_tt6&_nc_cat=100&ccb=1-7&_nc_sid=aa7b47&_nc_eui2=AeGnnjLPalRPkaO6k-TJC-gQWsYGP74DA_daxgY_vgMD95FXpRPsqQa_CgMCCnKiaZ-eLf8JZcZU8JKHHGpk8Vlt&_nc_ohc=lbHK85vDNzcQ7kNvwERCCil&_nc_oc=Adn9NhWs312C2PyFuW0piev7-tSVQ5VrUYEwP-DnRhMkIaR56A9QCGLA6KqBd_AsPAA&_nc_zt=23&_nc_ht=scontent-waw2-2.xx&_nc_gid=QmiX6f4vn6eYXKM_49GxSA&oh=00_Afo4aEZ66RYuF5zfNvHUJCMf1jKwoGaHuyHaIQYIfyrvSg&oe=69691FF5" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">Nike Green Sneakers</h5>
+            <h5  id="price" >$140</h5>
+            <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+</div>
+
+        </div>
+    </div>
+    <div class="col">
+        <div class="card">
+        <img style="height: 500px; " src="https://i.pinimg.com/736x/5c/ac/5e/5cac5e20e111473410ac64e5b6477727.jpg" class="card-img-top"  alt="...">
+        <div class="card-body">
+            <h5 class="card-title">Nike Yellow Sneakers</h5>
+            <h5  id="price" >$160</h5>
+            <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+</div>
+
+        </div>
+    </div>
+    <div class="col">
+        <div class="card">
+        <img style="height: 500px;" src="https://i.redd.it/vuw0wl6wfxr41.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">Nike Purple Sneakers</h5>
+            <h5  id="price" >$140</h5>
+            <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+</div>
+
+        </div>
+    </div>
+<div class="col">
+    <div class="card">
+      <img style="height: 500px;" src="https://i.pinimg.com/736x/9a/53/e4/9a53e4a122ef94ebccf2f88a5460a941.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Nike Dunk</h5>
+        <h5  id="price" >$130</h5>
+        <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img style="height: 500px;" src="https://preview.redd.it/nike-poster-v0-jxkuj45nbd0f1.jpeg?auto=webp&s=6b316a2a0956e1982c14ecb71c56897b9ca03bda" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Nike Dark Orange Jordans </h5>
+        <h5  id="price" >$120</h5>
+        <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+      </div>
+      
+    </div>
+  </div>
+
+    <div class="col">
+        <div class="card">
+        <img style="height: 500px;" src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/aqua-modern-%26-minimal-nike-poster-design-template-0dd6904b0b82966a203bf0f0940741bd_screen.jpg?ts=1750769309" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">Nike Aqua Sneakers</h5>
+            <h5  id="price" >$155</h5>
+            <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+</div>
+
+        </div>
+    </div>
+    <div class="col">
+        <div class="card">
+        <img style="height: 500px;" src="https://cdnb.artstation.com/p/assets/images/images/072/082/823/large/tejasborse-blue-air-jordan.jpg?1706595952" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">Nike Blue Jordans</h5>
+            <h5  id="price" >$200</h5>
+            <p class="card-text"> <button class="b1" >Add To Cart</button>   </p>
+</div>
+        </div>
+    </div>
+
+
+<!-- Items End -->
+</div>
+<br><br><br>
+<!-- Footer Start -->
+<div class="footer">
+    <p>© 2026 Nike Store. All rights reserved.</p>
+</div>
+<!-- Footer End -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("nike_cart")) || [];
+
+const cartPanel = document.getElementById("cart-panel");
+const cartItems = document.getElementById("cart-items");
+const cartCount = document.getElementById("cart-count");
+const totalItems = document.getElementById("total-items");
+const totalPriceEl = document.getElementById("total-price");
+
+/* open / close cart */
+document.querySelector(".cart").onclick = () => {
+  cartPanel.classList.add("active");
+};
+document.getElementById("close-cart").onclick = () => {
+  cartPanel.classList.remove("active");
+};
+
+/* add to cart */
+document.querySelectorAll(".b1").forEach(btn => {
+  btn.addEventListener("click", () => {
+
+
+
+    const card = btn.closest(".card");
+    const title = card.querySelector(".card-title").innerText;
+    const img = card.querySelector("img").src;
+    const price = parseFloat(
+      card.querySelector("#price").innerText.replace("$", "")
+    );
+
+    const existing = cart.find(item => item.title === title);
+
+    if (existing) {
+      existing.qty++;
+    } else {
+      cart.push({ title, img, price, qty: 1 });
+    }
+
+    updateCart();
+  });
+});
+
+/* update cart */
+function updateCart() {
+  cartItems.innerHTML = "";
+  let count = 0;
+  let totalPrice = 0;
+
+  cart.forEach((item, index) => {
+    count += item.qty;
+    totalPrice += item.price * item.qty;
+
+    cartItems.innerHTML += `
+      <div class="cart-item">
+        <img src="${item.img}" width="60">
+        <div>
+          <h6>${item.title}</h6>
+          <p>$${item.price} × ${item.qty}</p>
+          <div class="qty">
+            <button onclick="changeQty(${index}, -1)">−</button>
+            <span>${item.qty}</span>
+            <button onclick="changeQty(${index}, 1)">+</button>
+            <button onclick="removeItem(${index})">🗑</button>
+          </div>
+        </div>
+      </div>
+    `;
+  });
+
+  cartCount.innerText = count;
+  totalItems.innerText = count;
+  totalPriceEl.innerText = totalPrice.toFixed(2);
+
+  /* 🔐 SAVE TO LOCAL STORAGE */
+  localStorage.setItem("nike_cart", JSON.stringify(cart));
+}
+
+
+/* quantity change */
+function changeQty(index, value) {
+  cart[index].qty += value;
+  if (cart[index].qty <= 0) {
+    cart.splice(index, 1);
+  }
+  updateCart();
+}
+
+/* remove item */
+function removeItem(index) {
+  cart.splice(index, 1);
+  updateCart();
+}
+updateCart();
+
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const burger = document.getElementById("menu-toggle");
+    const nav = document.getElementById("nav-links");
+
+    burger.addEventListener("click", () => {
+      nav.classList.toggle("show");
+    });
+  });
+</script>
+
+</body>
+</html>

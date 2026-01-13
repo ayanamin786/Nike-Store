@@ -1,0 +1,213 @@
+
+body {
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+
+
+/* LINKS */
+
+
+/* CART */
+.cart {
+  position: relative;
+  cursor: pointer;
+}
+
+.p1 {
+  background: white;
+  color: black;
+  font-size: 18px;
+  border-radius: 50%;
+  padding: 6px 10px;
+  font-weight: bold;
+    margin-top: -15px;
+  box-shadow: 2px 2px 10px rgb(0, 0, 0);
+ margin-left: -30px;
+  position: fixed;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  background: black;
+  color: white;
+  padding: 20px !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* DESKTOP MENU */
+.nav-links {
+  list-style: none;
+  display: flex;
+margin-left: 400px;
+  margin-top: 22px;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* CART */
+.cart {
+  cursor: pointer;
+}
+
+.p1 {
+  background: white;
+  color: black;
+  border-radius: 50%;
+  padding: 6px 10px;
+  font-weight: bold;
+}
+
+/* HAMBURGER */
+.menu-toggle {
+  display: none;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+/* 🔥 MOBILE FIX */
+@media (max-width: 768px) {
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    color: black !important;
+    width: 100%;
+    background: rgb(255, 255, 255);
+    flex-direction: column;
+    align-items: center;
+    display: none;   /* 👈 IMPORTANT */
+  }
+
+.nav-links a {
+    color: black !important;
+  }
+
+  .nav-links.show {
+    color: #000 !important;
+    display: flex;   /* 👈 THIS IS THE KEY */
+    margin-left: 0.4px !important;
+  }
+
+  .nav-links li {
+    padding: 15px 0;
+    color: black !important;
+  }
+}
+
+
+
+
+
+/* CART PANEL */
+#cart-panel {
+  position: fixed;
+  top: 0;
+  right: -400px;
+  width: 350px;
+  height: 100%;
+  background: #fff;
+  box-shadow: -5px 0 15px rgba(0,0,0,0.3);
+  transition: 0.4s;
+  z-index: 2000;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+#cart-panel.active {
+  right: 0;
+}
+
+
+
+
+.carousel-item {
+  /* Change '2s' to your preferred speed */
+  transition: transform 2s ease-in-out !important;
+}
+
+/* If using the 'fade' effect, target the opacity as well */
+.carousel-fade .carousel-item {
+  transition-property: opacity !important;
+  transition-duration: 1s !important;
+}
+.carousel-item active{
+    transition: transform 2s ease-in-out !important;
+}
+.carousel-item active{
+      transition-property: opacity !important;
+  transition-duration: 1s !important;
+}
+.carousel-item img{
+    height: 660px !important;
+}
+.b1{
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    padding: 10px 20px 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 1s ease;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, sans-serif;}
+.b1:hover{
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+/* Hover Zoom Effect In Cards */
+.card:hover {
+    transform: scale(1.05);
+    transition: transform 0.4s ease-in-out;
+    box-shadow: 1px 1px 15px #3332329d;
+    
+
+}
+/* arrange cards */
+.card{
+    margin-bottom: 30px;
+}
+
+
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, sans-serif;
+    font-size: 18px;
+    margin-top: 40px;
+}
+.footer p{
+    margin: 0;
+}
+
+
